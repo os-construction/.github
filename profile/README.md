@@ -20,6 +20,7 @@ Construction software that keeps project management, project financials and comp
 
 ### Build on it
 
+- [construction-calcs](https://github.com/os-construction/construction-calcs): dependency-free JS formulas for WIP over/under billing, retainage, earned value, bond premium, bonding capacity and labor burden (MIT)
 - [REST API and webhooks](https://os.construction/developers)
 - [CLI on npm](https://www.npmjs.com/package/@os-construction/cli)
 
